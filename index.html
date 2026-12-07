@@ -381,7 +381,7 @@ document.addEventListener('input',e=>{
  local();complete();schedule();
 });
 window.addEventListener('online',()=>{if(state)schedule(0)});
-function complete(){const n=requiredFieldIds.filter(k=>String(state.fields[k]||'').trim()).length,p=Math.round(100*n/requiredFieldIds.length);$('progress').value=p;return $('grade').textContent='Completion grade: '+p+'% ('+n+' of '+fieldIds.length+' required responses completed)'}
+function complete(){const n=requiredFieldIds.filter(k=>String(state.fields[k]||'').trim()).length,p=Math.round(100*n/requiredFieldIds.length);$('progress').value=p;return $('grade').textContent='Completion grade: '+p+'% (' +n+' of '+requiredFieldIds.length+' required responses completed)'}
 function assignmentPdf(){
  local();
  if(!window.jspdf){alert('Assignment PDF unavailable. Use Emergency PDF.');return}
