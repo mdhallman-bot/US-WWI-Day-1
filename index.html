@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WWI Day 1 · The July Crisis</title>
+<script src="assets/jspdf.umd.min.js" defer></script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3ec;color:#19323d;font:17px/1.55 system-ui,sans-serif}header{background:#183846;color:white;padding:2rem max(1rem,calc((100% - 940px)/2))}h1{font:700 clamp(2rem,5vw,3.5rem)/1.08 Georgia;margin:.25em 0}h2{font-family:Georgia}main{max-width:980px;margin:auto;padding:1rem}section,article,aside{padding:1rem 1.25rem;margin:1rem 0;background:white;border:1px solid #d6ddd9;border-radius:12px}label{font-weight:650;display:block}button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer;padding:.5em .8em;background:#eef6f6;border:1px solid #46757a;border-radius:7px;margin:.25em .25em .25em 0}button:hover{background:#d6eaeb}button:disabled{opacity:.55}textarea,select,input{padding:.45em;border:1px solid #667982;border-radius:5px;max-width:100%}textarea{width:100%;display:block}small,.frames{color:#405963}.frames{margin:.4em 0 1em}.grid,.map{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6em}.grid a,.map span{display:block;border:1px solid #92b2b8;padding:.55em;background:#e9f2f4;border-radius:8px;color:inherit}.map{grid-template-columns:repeat(4,minmax(0,1fr));text-align:center;font-size:.9em}.map .active{background:#f6d8ad;border:2px solid #875321}.map .involved:not(.active){background:#d2e8df;border-color:#408471}.map small{display:block}.legend{font-size:.88em}.term{text-decoration:underline dotted;position:relative;cursor:help}.term span{display:none;position:absolute;background:#183846;color:white;padding:.45em;border-radius:5px;width:min(220px,70vw);z-index:3;left:0;top:100%;font-size:.88em;font-weight:400}.term:hover span,.term:focus span,.term.on span{display:block}summary{cursor:pointer}a{color:#18596e}:focus-visible{outline:3px solid #bc5f20;outline-offset:3px}progress{width:100%}[hidden]{display:none!important}@media(max-width:520px){.map{font-size:.72em}section,article,aside{padding:.8rem}}
+</style>
+<header><div>U.S. History · World War I · Day 1</div><h1>The July Crisis</h1><div>How did a regional crisis become a world war?</div></header>
+<main>
+<section id="gate"><label for="alias">Student alias</label><p>Use your class alias with at least two letters and two numbers. Use no real name or school ID.</p><input id="alias" maxlength="20" autocomplete="off"> <button id="begin">Restore / Begin</button><p id="gateStatus" role="status"></p></section>
+<div id="work" hidden>
+<section><strong id="student"></strong><p id="localStatus" role="status"></p><p id="cloudStatus" role="status"></p><progress id="progress" value="0" max="100" aria-label="Assignment completion"></progress><strong id="grade"></strong><div class="tools"></div></section>
+<p>Start after you submit the Imperialism test. Work quietly and independently. Plan for 45–50 minutes and finish for homework if needed.</p>
+<section><h2>Thinking Is Fun!</h2><div id="opening"></div>
+<details><summary>Reveal two perspectives</summary><p>Helping quickly might discourage an attack and reassure other partners. Waiting for more information might prevent you from joining a conflict you could help settle.</p></details></section>
+<section><h2>Europe in 1914</h2><p>Four pressures shaped what leaders expected and feared. Use MAIN to remember them as you investigate the crisis.</p>
+<div class="grid"><a href="#militarism"><strong>Militarism</strong><br>Military buildup and plans increased pressure to act quickly.</a><a href="#alliances"><strong>Alliances</strong><br>Leaders weighed the risks of backing or losing partners.</a><a href="#imperialism"><strong>Imperialism</strong><br>Competition for territory and influence deepened distrust.</a><a href="#nationalism"><strong>Nationalism</strong><br>Competing goals for independence and power raised tensions.</a></div>
+<article id="militarism"><h3>M · Militarism</h3><p>Britain and Germany competed to build powerful fleets. Governments hoped military strength would discourage attacks. Army planners also drew up schedules for moving people and supplies. In a crisis, leaders could fear that giving diplomacy more time would give a rival’s army a head start.</p></article>
+<article id="alliances"><h3>A · Alliances</h3><p>Germany and Austria-Hungary were allies. France and Russia also had an alliance, and Britain had agreements with France and Russia. These relationships differed in what they promised. Leaders still had to decide how far to go for a partner. Italy, an ally of Germany and Austria-Hungary before the war, stayed neutral in 1914.</p></article>
+<article id="imperialism"><h3>I · Imperialism</h3><p>European powers competed for colonies, trade, and influence. Germany challenged France’s growing influence in Morocco in 1905 and again in 1911. Those disputes were settled without a major war, but competition over places outside Europe deepened mistrust among European powers.</p></article>
+<article id="nationalism"><h3>N · Nationalism</h3><p>Some South Slav nationalists wanted people with related languages and histories to unite across borders. Austria-Hungary ruled many national groups and had annexed Bosnia and Herzegovina. Its leaders feared that nationalist movements in the Balkans would weaken the empire. In Sarajevo, a Bosnian Serb nationalist, Gavrilo Princip, assassinated Archduke Franz Ferdinand and his wife Sophie on June 28, 1914.</p></article>
+</section>
+<section><h2>Take a seat at the decision table</h2><p>Read each briefing as an adviser to the country highlighted below. Predict what its leaders did, then reveal what happened. Your reasoning matters more than guessing correctly.</p>
+<details open><summary>Europe 1914 · Schematic locator map</summary><p class="legend">Approximate west-to-east positions. Blank spaces are for layout. Borders and distances are omitted. Gold marks the country you advise. Green marks other countries directly involved by this point.</p><div class="map" id="map"></div></details>
+<p id="round"></p><div id="card"></div><button id="prev">Previous decision</button><button id="next">Next decision</button>
+</section>
+<section><h2>Explain how the crisis widened</h2><div id="synthesis"></div></section>
+<section><h2>Across the Atlantic</h2><p>The United States chose neutrality in 1914. In the Imperialism unit, you saw how overseas trade and naval power mattered to the United States. On Day 2 you’ll examine trade data and other evidence to see what put pressure on neutrality.</p><div id="bridge"></div><div class="tools"></div></section>
+<p><small>Historical reference: <a href="https://www.open.edu/openlearn/history-the-arts/history/world-history/the-july-crisis-chronology">Annika Mombauer, The July Crisis: A chronology, OpenLearn</a>. Locator map is a teacher-created schematic.</small></p></div></main>
+<script>
+const CLOUD_URL = 'https://script.google.com/macros/s/AKfycbxOH1d2pLwAGtD6uaKX1mRdaTkJR99xLFP5Ubj1UBFfivHRTOWztyvb2SPxyvzmRfvVkw/exec';
+const LESSON='wwi_day1_july_crisis';
+const cards=[
+ ['Germany','July 5–6','Austria-Hungary is considering action against Serbia after the assassination. You want to keep your ally strong, but Russia might support Serbia. What do you think Germany did in response?',['Urged Austria-Hungary to hold back','Offered help only if Austria-Hungary was attacked','Promised support even if the conflict widened'],2,'Germany promised strong support, later called a blank check. That reassurance made it less risky for Austria-Hungary to confront Serbia.'],
+ ['Austria-Hungary','July 25–28','Germany has promised support. Your government sent Serbia an ultimatum. Serbia accepted most demands but resisted parts that would let Austrian officials take part in proceedings inside Serbia. What do you think Austria-Hungary did in response?',['Accepted Serbia’s reply','Kept negotiating without declaring war','Declared war on Serbia'],2,'Austria-Hungary judged the answer insufficient and declared war on July 28. Russia now faced a choice about how far it would go to back Serbia.'],
+ ['Russia','July 28–30','Austria-Hungary has declared war on Serbia. Your leaders want to support Serbia and keep influence in the Balkans. Preparing troops takes time, and Germany may interpret those preparations as a threat. What do you think Russia did in response?',['Ordered general mobilization after initially taking more limited measures','Kept its preparations limited to Austria-Hungary','Stayed out militarily'],0,'Russia ordered general mobilization on July 30. Germany saw Russian military preparations as a threat and demanded that Russia stop.'],
+ ['Germany','August 1–3','Russia has ordered general mobilization. France is Russia’s ally. Your military plans call for moving quickly against France if Germany faces war on both fronts. What do you think Germany did in response?',['Held off declaring war while negotiations continued','Declared war on Russia and then France','Declared war on Russia and kept France out of its plans'],1,'Germany declared war on Russia on August 1 and France on August 3. Its troops entered neutral Belgium on August 4 on the way toward France.'],
+ ['Britain','August 4','Germany has invaded neutral Belgium. Britain had helped guarantee Belgian neutrality. British leaders also worry about German power near the English Channel. What do you think Britain did in response?',['Stayed neutral','Protested and stayed out of the war','Demanded German withdrawal and then entered the war'],2,'Britain issued an ultimatum and declared war on Germany on August 4. The fighting eventually extended beyond Europe as empires mobilized people and resources across the world.']
+];
+const glossary={
+ 'militarism':'Building up military power and giving military preparation a large role in policy.',
+ 'alliances':'Agreements or relationships in which countries support each other.',
+ 'alliance':'An agreement or partnership between countries.',
+ 'ally':'A partner that supports another country.',
+ 'imperialism':'Extending a country’s power over other peoples or territories.',
+ 'nationalism':'Strong identification with a nation and support for its goals or independence.',
+ 'balkans':'A region of southeastern Europe that includes Serbia and Bosnia.',
+ 'annexed':'Took control of a territory and made it part of a country or empire.',
+ 'assassinated':'Killed a prominent person, often for political reasons.',
+ 'assassination':'The killing of a prominent person, often for political reasons.',
+ 'diplomacy':'Countries trying to settle issues through talks or agreements.',
+ 'ultimatum':'A final demand with a warning about what will happen if it is refused.',
+ 'mobilization':'Preparing troops and supplies for possible war.',
+ 'mobilized':'Prepared people and supplies for war.',
+ 'neutrality':'The position of staying out of a war.',
+ 'neutral':'Not taking part in a war.',
+ 'briefing':'A short explanation of what you need to know before making a decision.',
+ 'regional':'In one part of the world.',
+ 'influence':'The ability to affect what others do.',
+ 'guarantee':'Make a promise to uphold or protect something.',
+ 'long-term pressure':'A problem or condition that builds over time.',
+ 'trigger':'An event that sets a crisis in motion.',
+ 'specific':'Exact or clearly identified.',
+ 'widened':'Spread to involve more countries.'
+};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const terms=new RegExp('\\b('+Object.keys(glossary).sort((a,b)=>b.length-a.length).join('|')+')\\b','gi');
+function gloss(s){return s.split(terms).map((v,i)=>i%2?'<span class="term" tabindex="0" role="button" aria-expanded="false">'+esc(v)+'<span>'+esc(glossary[v.toLowerCase()])+'</span></span>':esc(v)).join('')}
+const writing={
+ opening:['A country you have promised to support gets into a conflict. What would you want to know before deciding whether to help?','Before deciding, I would want to know whether ___.','I would weigh ___ against ___ because ___.'],
+ synthesis:['Trace two connected decisions from the timeline. How did the first change the choices facing the next country? Use one long-term pressure and a specific detail to explain why the crisis widened.','When ___ decided to ___, it pushed ___ to consider ___. The pressure of ___ mattered because ___.','The decision by ___ made ___ more likely by ___. This shows how ___ helped turn the crisis into a wider war.'],
+ bridge:['What is one way overseas trade or interests might make it harder for the United States to remain neutral?','It might be harder to stay neutral if ___ because ___.','Even if U.S. leaders wanted to stay out, an overseas interest such as ___ could push them toward ___ by ___.']
+};
+const labels={opening:writing.opening[0]};
+for(let i=0;i<cards.length;i++) labels['decision'+i]=cards[i][1]+' · '+cards[i][0]+' prediction';
+Object.assign(labels,{synthesis:writing.synthesis[0],bridge:writing.bridge[0]});
+const fieldIds=Object.keys(labels);
+for(const [id,[prompt,a,b]] of Object.entries(writing)) $(id).innerHTML='<label for="answer-'+id+'">'+gloss(prompt)+'</label><textarea id="answer-'+id+'" data-field="'+id+'" rows="3" maxlength="6000"></textarea><div class="frames">'+esc(a)+'<br>'+esc(b)+'</div>';
+for(const p of document.querySelectorAll('#work p')) if(!p.id && !p.children.length) p.innerHTML=gloss(p.textContent);
+document.addEventListener('click',e=>{const t=e.target.closest('.term');if(t)t.setAttribute('aria-expanded',String(t.classList.toggle('on')))});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.term')){e.preventDefault();e.target.click()}});
+let step=0, alias='', state=null, meta=null, ready=false, blocked=false, busy=false, timer;
+const revealed=new Set();
+function draw(){
+ const [country,date,brief,options,actual,outcome]=cards[step];
+ const value=state.fields['decision'+step]||'';
+ $('round').textContent='Decision '+(step+1)+' of '+cards.length;
+ const involved=['Austria-Hungary','Serbia',...(step>=1?['Germany']:[]),...(step>=3?['Russia']:[]),...(step>=4?['France','Belgium']:[])];
+ $('map').innerHTML=['Britain','','Germany','Russia','France','Belgium','Austria-Hungary','','','','Serbia',''].map(name=>'<span class="'+(name===country?'active':involved.includes(name)?'involved':'')+'">'+esc(name)+'</span>').join('');
+ $('card').innerHTML='<h3>'+esc(date)+' · You advise '+esc(country)+'</h3><p>'+gloss(brief)+'</p><label for="prediction">Your prediction</label><select id="prediction" data-field="decision'+step+'"><option value="">Choose a response</option>'+options.map(o=>'<option>'+esc(o)+'</option>').join('')+'</select><div><button id="reveal">Reveal what happened</button></div><p id="outcome" role="status"></p>';
+ $('prediction').value=value;
+ $('reveal').disabled=!value;
+ function show(){ $('outcome').innerHTML='<strong>'+gloss(options[actual])+'.</strong> '+gloss(outcome); }
+ if(revealed.has(step)&&value) show();
+ $('reveal').onclick=()=>{revealed.add(step);show()};
+ $('prev').disabled=step===0;$('next').disabled=step===cards.length-1;
+}
+$('prev').onclick=()=>{step--;draw()};
+$('next').onclick=()=>{step++;draw()};
+
+const key=()=>LESSON+'_'+alias;
+const canonical=s=>JSON.stringify({lesson:s.lesson,alias:s.alias,fields:s.fields});
+function hash(s){let h=2166136261;const t=canonical(s);for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)}return String(h>>>0)}
+function local(){
+ try{localStorage.setItem(key(),JSON.stringify({state,meta}));$('localStatus').textContent='Saved on this device';return true}
+ catch{$('localStatus').textContent='Device save unavailable. Download a PDF to keep a copy.';return false}
+}
+function jsonp(){
+ return new Promise((resolve,reject)=>{
+ const script=document.createElement('script'), cb='wwi'+Math.random().toString(36).slice(2);
+ const timeout=setTimeout(()=>done(new Error('Cloud request timed out')),9000);
+ function done(err,data){clearTimeout(timeout);delete window[cb];script.remove();err?reject(err):resolve(data)}
+ window[cb]=r=>r.ok?done(null,r):done(new Error(r.error||'Cloud load failed'));
+ script.onerror=()=>done(new Error('Cannot reach cloud'));
+ script.src=CLOUD_URL+'?'+new URLSearchParams({action:'load',alias,callback:cb,_:Date.now()});
+ document.head.append(script);
+ });
+}
+const status=s=>$('cloudStatus').textContent=s;
+function conflicts(){blocked=true;status('Conflict — device work preserved and cloud copy protected. Download your PDF and tell your teacher.')}
+function matches(remote,snapshot){return remote.found && remote.checksum===hash(snapshot) && canonical(remote.payload)===canonical(snapshot)}
+function schedule(ms=1300){clearTimeout(timer);if(!blocked)timer=setTimeout(push,ms)}
+async function push(){
+ if(busy||blocked||!state)return;
+ busy=true;
+ try{
+  status('Saving to cloud…');
+  if(!ready){
+   const r=await jsonp();
+   if(!r.found&&meta.revision>0){conflicts();return}
+   if(r.found&&!matches(r,state)&&!(meta.pending&&matches(r,meta.pending.snapshot))&&!(r.serverRevision===meta.revision&&r.checksum===meta.verified)){conflicts();return}
+   if(r.found&&(matches(r,state)||(meta.pending&&matches(r,meta.pending.snapshot)))){meta.revision=r.serverRevision;meta.verified=r.checksum;meta.pending=null;local()}
+   ready=true;
+  }
+  if(!meta.pending&&meta.verified===hash(state)){status('Cloud verified');return}
+  const pending=meta.pending||(meta.pending={snapshot:JSON.parse(canonical(state)),base:meta.revision,id:'wwi-'+Date.now()+'-'+Math.random().toString(36).slice(2)});
+  local();
+  const checksum=hash(pending.snapshot);
+  await fetch(CLOUD_URL,{method:'POST',mode:'no-cors',redirect:'follow',signal:AbortSignal.timeout(14000),headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'save',alias,baseRevision:pending.base,payload:pending.snapshot,checksum,requestId:pending.id})});
+  const r=await jsonp();
+  if(matches(r,pending.snapshot)){
+   meta.revision=r.serverRevision;meta.verified=checksum;meta.pending=null;local();
+   status(hash(state)===checksum?'Cloud verified':'Saved on this device · newer edits pending');
+  }else if(r.serverRevision>pending.base){conflicts()}
+  else throw new Error('Save not verified');
+ }catch{status('Cloud unavailable — keep this device copy or download a PDF. Retrying automatically.')}
+ finally{busy=false;if(!blocked&&(meta.pending||meta.verified!==hash(state)))schedule(meta.pending||!ready?15000:1300)}
+}
+async function begin(){
+ alias=$('alias').value.trim().toUpperCase();
+ if(!/^(?=(?:.*[A-Z]){2})(?=(?:.*[0-9]){2})[A-Z0-9]{4,20}$/.test(alias)){$('gateStatus').textContent='Use 2 or more letters and 2 or more numbers.';return}
+ $('begin').disabled=true;$('alias').disabled=true;$('gateStatus').textContent='Checking saved work…';
+ let prior;try{prior=JSON.parse(localStorage.getItem(key()))}catch{}
+ state=prior?.state||{lesson:LESSON,alias,fields:{}};
+ meta=prior?.meta||{revision:0,verified:'',pending:null};
+ try{
+  const r=await jsonp();ready=true;
+  if(r.found){
+   if(!prior||matches(r,state)){state=prior?state:r.payload;meta={revision:r.serverRevision,verified:r.checksum,pending:null}}
+   else if(meta.pending&&matches(r,meta.pending.snapshot)){meta={revision:r.serverRevision,verified:r.checksum,pending:null}}
+   else if(!(r.serverRevision===meta.revision&&r.checksum===meta.verified)) conflicts();
+  }else if(meta.revision>0) conflicts();
+  if(!blocked)status(meta.verified===hash(state)?'Cloud verified':'Cloud ready');
+ }catch{status('Cloud unavailable — working from this device.')}
+ $('student').textContent='Student alias: '+alias;
+ document.querySelectorAll('textarea[data-field]').forEach(el=>el.value=state.fields[el.dataset.field]||'');
+ const unresolved=cards.findIndex((_,i)=>!state.fields['decision'+i]);step=unresolved<0?0:unresolved;
+ draw();complete();local();$('gate').hidden=true;$('work').hidden=false;
+ if(prior&&!blocked&&hash(state)!==meta.verified)schedule();
+}
+$('begin').onclick=begin;$('alias').addEventListener('keydown',e=>{if(e.key==='Enter'&&!$('begin').disabled)begin()});
+document.addEventListener('input',e=>{
+ const id=e.target.dataset.field;if(!id||!state)return;
+ state.fields[id]=e.target.value;
+ if(id.startsWith('decision')){
+  $('reveal').disabled=!e.target.value;
+  if(!e.target.value){revealed.delete(step);$('outcome').textContent=''}
+ }
+ local();complete();schedule();
+});
+window.addEventListener('online',()=>{if(state)schedule(0)});
+function complete(){const n=fieldIds.filter(k=>String(state.fields[k]||'').trim()).length,p=Math.round(100*n/fieldIds.length);$('progress').value=p;return $('grade').textContent='Completion grade: '+p+'% ('+n+' of '+fieldIds.length+' required responses completed)'}
+function assignmentPdf(){
+ local();
+ if(!window.jspdf){alert('Assignment PDF unavailable. Use Emergency PDF.');return}
+ const doc=new window.jspdf.jsPDF({unit:'mm',format:'a4'});let y=19;
+ function write(s,size=11,bold=false){doc.setFont('helvetica',bold?'bold':'normal');doc.setFontSize(size);for(const paragraph of String(s).split(/\r?\n/)) for(const line of doc.splitTextToSize(paragraph||' ',178)){if(y>278){doc.addPage();y=18}doc.text(line,16,y);y+=size*.48}}
+ write('WWI Day 1 · The July Crisis',18,true);
+ write('Student alias: '+alias,12,true);write(complete(),12,true);y+=6;
+ for(const id of fieldIds){if(y>264){doc.addPage();y=18}write(labels[id],11,true);write(state.fields[id]||'(blank)');y+=4}
+ write('Historical reference: The July Crisis: A chronology, OpenLearn.');
+ doc.save('WWI-Day-1-'+alias+'.pdf');
+}
+function emergency(){
+ local();const w=window.open('','_blank');if(!w){alert('Allow pop-ups to use Emergency PDF.');return}
+ w.document.write('<!doctype html><meta charset="utf-8"><title>WWI Day 1 PDF</title><style>body{font:12pt/1.45 system-ui;margin:1.2cm}p{white-space:pre-wrap;overflow-wrap:anywhere}h2{font-size:12pt;break-after:avoid}</style><h1>WWI Day 1 · The July Crisis</h1><strong>Student alias: '+esc(alias)+'<br>'+esc(complete())+'</strong>'+fieldIds.map(id=>'<h2>'+esc(labels[id])+'</h2><p>'+esc(state.fields[id]||'(blank)')+'</p>').join('')+'<p>Historical reference: The July Crisis: A chronology, OpenLearn.</p>');
+ w.document.close();w.focus();w.print();
+}
+for(const bar of document.querySelectorAll('.tools')) for(const [label,fn] of [['Save now',()=>{local();if(!blocked){clearTimeout(timer);push()}}],['Download Assignment PDF',assignmentPdf],['Emergency PDF',emergency]]){const button=document.createElement('button');button.textContent=label;button.onclick=fn;bar.append(button)}
+</script></html>
