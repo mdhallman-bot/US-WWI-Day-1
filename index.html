@@ -30,11 +30,12 @@ figure{margin:1rem 0}figure img{display:block;width:100%;height:auto;border-radi
 <section><h2>Cracking the cartoon · Who did it?</h2>
 <p>John T. McCutcheon drew this cartoon as war spread in August 1914. Look closely, then use the timeline above to test what the cartoon suggests.</p>
 <figure class="source-visual"><img src="assets/crime-of-the-ages.svg" width="2048" height="1416" alt="Political cartoon titled The Crime of the Ages—Who Did It? Figures labeled with country names point at one another around a covered body labeled The Peace of Europe. A large hand enters from the upper left."><figcaption>John T. McCutcheon, <cite>The Crime of the Ages—Who Did It?</cite>, <cite>Chicago Daily Tribune</cite>, August 5, 1914. <a href="assets/crime-of-the-ages.svg" target="_blank" rel="noopener">Enlarge cartoon</a> · <a href="https://impactwhap.weebly.com/uploads/1/2/1/8/12181994/dbq_causes_ww1.pdf#page=3">Publication details</a>.</figcaption></figure>
-<div class="cartoon-guide"><strong>Analyze the cartoon.</strong><ol>
-<li><strong>Interpret a symbol.</strong> Find the figure labeled “The Peace of Europe.” Why do you think McCutcheon shows peace as a victim of a crime?</li>
-<li><strong>Read the body language.</strong> Find two labeled countries whose figures point at each other. How do their gestures help answer the question in the title? What is the cartoonist suggesting about blame?</li>
-<li><strong>Check the claim.</strong> Choose one accusation shown in the cartoon. Which event on the timeline makes that accusation understandable? What does the cartoon leave out that would help someone judge responsibility?</li>
-</ol><p>Think through these questions before writing your response below.</p><details><summary>Help reading the labels and symbols</summary><p>Start with Austria and “Servia” (Serbia) on the right or Russia and Germany near the center. “Austria” stands for Austria-Hungary and “England” stands for Britain. Follow each figure’s pointing finger. Then check what those governments actually did in the timeline.</p><p>A symbol is something drawn to stand for a bigger idea. A cartoon can show how its artist saw the crisis. To judge who was responsible, use the evidence from the timeline as well.</p></details></div>
+<div class="cartoon-guide"><strong>Look closely at three details.</strong><ol>
+<li><strong>At the top:</strong> Read the label “The Peace of Europe.” Why did McCutcheon draw peace as a body with a knife in it? What does that make the outbreak of war look like?</li>
+<li><strong>On the right:</strong> Austria and “Servia” point at each other. If Austria’s figure could speak, what might it accuse Serbia of? What could Serbia’s figure say back? Use the June 28 and July 25–28 timeline entries.</li>
+<li><strong>In the center:</strong> Russia and Germany point at each other. Use the July 28–30 and August 1–3 entries to explain what each country could point to as evidence that the other widened the crisis.</li>
+</ol><details><summary>Help reading the labels and symbols</summary><p>“Servia” is an older spelling of Serbia. “Austria” means Austria-Hungary. A symbol is something drawn to represent an idea. Start with the label attached to the body. Then follow the pointing fingers before you look at the timeline.</p></details></div>
+<h3>What is the cartoonist saying about blame?</h3><div id="cartoonBlame"></div>
 <h3>Explain how the crisis widened</h3><div id="synthesis"></div></section>
 <section><h2>Across the Atlantic</h2><p>The United States chose neutrality in 1914. In the Imperialism unit, you saw how overseas trade and naval power mattered to the United States. On Day 2 you’ll examine trade data and other evidence to see what put pressure on neutrality.</p><div id="bridge"></div><div class="tools"></div></section>
 <p><small>Historical reference: <a href="https://www.open.edu/openlearn/history-the-arts/history/world-history/the-july-crisis-chronology">Annika Mombauer, The July Crisis: A chronology, OpenLearn</a>. The map and evidence cards are credited where they appear.</small></p></div></main>
@@ -100,6 +101,7 @@ const terms=new RegExp('\\b('+Object.keys(glossary).sort((a,b)=>b.length-a.lengt
 function gloss(s){return s.split(terms).map((v,i)=>i%2?'<span class="term" tabindex="0" role="button" aria-expanded="false">'+esc(v)+'<span>'+esc(glossary[v.toLowerCase()])+'</span></span>':esc(v)).join('')}
 const writing={
  opening:['Which of your earlier decisions made a later choice harder? Identify both rounds and explain how one decision affected your options.','In Round ___ I chose ___. That made Round ___ harder because ___.','My choice in Round ___ sent the message that ___. By Round ___, that made it harder to ___ because ___.'],
+ cartoonBlame:['The title asks “Who did it?” Look at the two pairs pointing at each other: Austria and Serbia, and Russia and Germany. What do those gestures suggest about how countries explained the outbreak of war? Describe one specific gesture and use the timeline to explain why that country might point at the other.','___ points at ___. The timeline shows that ___. This suggests the cartoonist is saying ___.','By drawing ___ pointing at ___, McCutcheon suggests ___. The timeline helps explain the accusation because ___.'],
  synthesis:['The cartoon shows countries pointing fingers. Use two connected decisions from the timeline to explain how the first changed the second country’s choices. Connect one of those decisions to a MAIN pressure.','The cartoon shows countries blaming each other. When ___ decided to ___, it pushed ___ to consider ___. The MAIN pressure of ___ mattered because ___.','The pointing suggests ___. The timeline helps explain why the crisis spread: ___ made ___ more likely by ___. The MAIN pressure of ___ helps explain that link because ___.'],
  bridge:['What is one way overseas trade or interests might make it harder for the United States to remain neutral?','It might be harder to stay neutral if ___ because ___.','Even if U.S. leaders wanted to stay out, an overseas interest such as ___ could push them toward ___ by ___.']
 };
@@ -111,7 +113,7 @@ for(const [i,[title]] of simulation.entries()){
 }
 labels.opening=writing.opening[0];
 for(let i=0;i<cards.length;i++) labels['decision'+i]=cards[i][1]+' · '+cards[i][0]+' prediction';
-Object.assign(labels,{synthesis:writing.synthesis[0],bridge:writing.bridge[0]});
+Object.assign(labels,{cartoonBlame:writing.cartoonBlame[0],synthesis:writing.synthesis[0],bridge:writing.bridge[0]});
 const fieldIds=Object.keys(labels);
 for(const [id,[prompt,a,b]] of Object.entries(writing)) $(id).innerHTML='<label for="answer-'+id+'">'+gloss(prompt)+'</label><textarea id="answer-'+id+'" data-field="'+id+'" rows="3" maxlength="6000"></textarea><div class="frames">'+esc(a)+'<br>'+esc(b)+'</div>';
 for(const el of document.querySelectorAll('[data-cause]')) el.onclick=()=> $('cause-'+el.dataset.cause).showModal();
