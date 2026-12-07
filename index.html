@@ -8,6 +8,7 @@ figure{margin:1rem 0}figure img{display:block;width:100%;height:auto;border-radi
 .source-visual{max-width:740px;margin-inline:auto}.source-visual img{border:1px solid #bccacb}.cartoon-guide{background:#edf4f3;border-radius:9px;padding:.75rem 1rem;margin:1rem 0}.cartoon-guide li{margin:.45rem 0}.cartoon-guide details{margin-top:.6rem}
 .timeline-row{display:grid;grid-template-columns:minmax(0,1fr) 135px;gap:.8rem;align-items:start}.timeline-visual{margin:0;text-align:center}.timeline-visual a{display:block}.timeline-thumb{display:block;width:100%;aspect-ratio:1.55;background-image:url("assets/europe-1914.svg");background-position:var(--crop);background-size:var(--zoom,260%) auto;border:1px solid #9fb5bd;border-radius:8px;overflow:hidden}.timeline-thumb img{width:100%;height:100%;object-fit:cover;border-radius:0}.timeline-thumb.document img{object-fit:contain;background:#ebe4d5}.timeline-visual figcaption{font-size:.72rem;line-height:1.28;margin:.25rem 0 0}@media(max-width:530px){.timeline-row{grid-template-columns:minmax(0,1fr) 84px;gap:.5rem}.timeline-visual figcaption{font-size:.67rem}}
 .sim-options{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:1rem 0}.sim-options label{border:1px solid #a9c0c4;border-radius:8px;padding:.75rem;cursor:pointer}.sim-options label:has(:checked){background:#e1efee;border-color:#46757a}.sim-options label>span{display:block;font-weight:400;margin-top:.35rem}.sim-options legend{font-weight:700}.sim-summary li{margin:.5rem 0}@media(max-width:590px){.sim-options{grid-template-columns:1fr}}
+.practice-grid{display:grid;gap:.8rem}.practice-grid label{font-weight:600}.practice-grid select{display:block;margin-top:.3rem}.practice-feedback{margin:.3rem 0;color:#224e53}.video-cover{display:block;position:relative;max-width:620px;margin:.8rem 0;padding:0;overflow:hidden;background:#183846;color:white;width:100%;aspect-ratio:16/9}.video-cover img{display:block;width:100%;height:100%;object-fit:cover}.video-cover span{display:block;position:absolute;left:0;right:0;bottom:0;background:#183846;color:white;padding:.55rem;text-align:left}.video-frame{display:block;width:100%;max-width:620px;aspect-ratio:16/9;border:0;margin:.8rem 0}
 </style>
 <header><div>U.S. History · World War I · Day 1</div><h1>The July Crisis</h1><div>How did a regional crisis become a world war?</div></header>
 <main>
@@ -23,10 +24,19 @@ figure{margin:1rem 0}figure img{display:block;width:100%;height:auto;border-radi
 <div><button id="sim-prev" type="button">Previous round</button><button id="sim-next" type="button">Next round</button></div>
 <div id="sim-review" hidden><h3>Review your decisions</h3><ol id="sim-summary" class="sim-summary"></ol><div id="opening"></div><p><strong>Bridge to 1914.</strong> As you investigate the July Crisis, look for choices that widened the conflict and moments when leaders could still have taken a different path.</p></div></section>
 <section><h2>Europe in 1914 · Four pressures</h2><p>Open each part of MAIN. Read how the pressure worked and examine its evidence before you take a seat at the decision table.</p><div class="main-web"><strong>EUROPE<br>1914</strong><button type="button" data-cause="militarism">Militarism</button><button type="button" data-cause="alliances">Alliances</button><button type="button" data-cause="imperialism">Imperialism</button><button type="button" data-cause="nationalism">Nationalism</button></div><dialog id="cause-militarism" aria-labelledby="title-militarism"><form method="dialog"><button class="dialog-close" aria-label="Close militarism card">Close</button></form><h3 id="title-militarism">M · Militarism</h3><p>Britain and Germany competed to build powerful fleets. Governments hoped military strength would discourage attacks. Army planners also drew up schedules for moving people and supplies. In a crisis, leaders could fear that giving diplomacy more time would give a rival’s army a head start.</p><figure class="evidence"><figcaption><strong>Dreadnought battleships, 1906 and 1914</strong><br>Each bar shows a ship count on the same scale.</figcaption><div class="bar-row"><span>Britain 1906</span><i aria-hidden="true" style="--w:3.4482758620689653%"></i><strong>1</strong></div><div class="bar-row germany"><span>Germany 1906</span><i aria-hidden="true" style="--w:0%"></i><strong>0</strong></div><div class="bar-row"><span>Britain 1914</span><i aria-hidden="true" style="--w:100%"></i><strong>29</strong></div><div class="bar-row germany"><span>Germany 1914</span><i aria-hidden="true" style="--w:58.620689655172406%"></i><strong>17</strong></div><figcaption><a href="https://ebooks.papacambridge.com/directories/IB/IB-ebooks/upload/causes%2C%20practices%20and%20effects%20of%20wars%20-%20andy%20dailey%20and%20sarah%20webb%20-%20first%20edition%20-%20hodder%202012.pdf#page=27">Data: Dailey and Webb, Source F</a></figcaption></figure><p><strong>Read the data.</strong> Which country added more ships? What does the increase on both sides suggest about military competition? What can these numbers tell you about preparation for war?</p></dialog><dialog id="cause-alliances" aria-labelledby="title-alliances"><form method="dialog"><button class="dialog-close" aria-label="Close alliances card">Close</button></form><h3 id="title-alliances">A · Alliances</h3><p>Germany and Austria-Hungary were allies. France and Russia also had an alliance, and Britain had agreements with France and Russia. These relationships differed in what they promised. Leaders still had to decide how far to go for a partner. Italy, an ally of Germany and Austria-Hungary before the war, stayed neutral in 1914.</p><figure><img src="assets/alliances-1914.svg" width="1002" height="593" alt="Map of prewar partnerships. Germany, Austria-Hungary and Italy formed the Triple Alliance. Britain, France and Russia were linked by the Triple Entente."><figcaption><a href="assets/alliances-1914.svg" target="_blank" rel="noopener">Enlarge alliance map</a> · <a href="https://commons.wikimedia.org/wiki/File:Map_Europe_alliances_1914-en.svg">historicair and Fluteflute, Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>. The map shows prewar relationships. Italy stayed neutral in 1914.</figcaption></figure><p><strong>Read the map.</strong> Which countries might get involved if Germany fought Russia? Why would leaders still have a choice?</p></dialog><dialog id="cause-imperialism" aria-labelledby="title-imperialism"><form method="dialog"><button class="dialog-close" aria-label="Close imperialism card">Close</button></form><h3 id="title-imperialism">I · Imperialism</h3><p>European powers competed for colonies, trade, and influence. Germany challenged France’s growing influence in Morocco in 1905 and again in 1911. Those disputes were settled without a major war, but competition over places outside Europe deepened mistrust among European powers.</p><div class="evidence"><strong>Two crises over Morocco</strong><div class="visual-chain"><span>1905 · Germany challenges French influence</span> → <span>1911 · Germany sends a gunboat to Agadir</span></div><p><strong>Look back at the opening map.</strong> Find Morocco below Spain. Why might a dispute in North Africa make European governments less willing to trust each other?</p></div></dialog><dialog id="cause-nationalism" aria-labelledby="title-nationalism"><form method="dialog"><button class="dialog-close" aria-label="Close nationalism card">Close</button></form><h3 id="title-nationalism">N · Nationalism</h3><p>Some South Slav nationalists wanted people with related languages and histories to unite across borders. Austria-Hungary ruled many national groups and had annexed Bosnia and Herzegovina. Its leaders feared that nationalist movements in the Balkans would weaken the empire. In Sarajevo, a Bosnian Serb nationalist, Gavrilo Princip, assassinated Archduke Franz Ferdinand and his wife Sophie on June 28, 1914.</p><div class="evidence"><strong>Two goals in the Balkans</strong><div class="visual-chain"><span>Some South Slav nationalists wanted unity across borders</span> ↔ <span>Austria-Hungary wanted to hold its empire together</span></div><p><strong>Use the map.</strong> Sarajevo was inside Austria-Hungary, near Serbia. Why might leaders in Vienna see a movement for unity across that border as a threat?</p></div></dialog></section>
+<section><h2>Check the four MAIN pressures</h2><p>Match each example to the pressure it best shows. Check your answers and read why each example fits.</p><div id="main-check" class="practice-grid"></div><button id="check-main" type="button">Check answers</button><p id="main-status" role="status"></p></section>
 <section><h2>Take a seat at the decision table</h2><p>Read each briefing as an adviser to the country highlighted below. Predict what its leaders did, then reveal what happened. Your reasoning matters more than guessing correctly.</p>
 <figure><div class="crisis-map"><img src="assets/europe-1914.svg" width="876" height="630" alt="Historical map of Europe in 1914 with markers for the governments involved in this decision."><div id="map"></div></div><figcaption id="mapLabel"></figcaption></figure>
-<p id="round"></p><div id="card"></div><button id="prev">Previous decision</button><button id="next">Next decision</button><h3>How the crisis spread</h3><ol class="timeline" id="timeline" aria-label="Revealed July Crisis events"></ol>
+<p id="round"></p><div id="card"></div>
+<aside id="causal-model" hidden><h3>Pause · How did Germany’s promise change the next choice?</h3><p>Germany’s promise made Austria-Hungary more willing to risk confronting Serbia. Its leaders expected Germany to stand behind them if Russia stepped in. An alliance mattered here because Germany decided how far it was willing to go for a partner.</p></aside>
+<aside id="causal-practice" hidden><h3>Pause · Explain the next link</h3><div id="causal"></div></aside>
+<button id="prev">Previous decision</button><button id="next">Next decision</button><h3>How the crisis spread</h3><ol class="timeline" id="timeline" aria-label="Revealed July Crisis events"></ol>
 </section>
+<section><h2>Crash Course · How World War I Started</h2>
+<p>As you watch, look for one decision that made it harder for another country to stay out. Notice who made the decision, what they did, and how it changed another country’s choices.</p>
+<div id="video-player"><button class="video-cover" id="play-crash-course" type="button"><img src="https://i.ytimg.com/vi/Cd2ch4XV84s/hqdefault.jpg" width="480" height="360" alt=""><span>▶ Play Crash Course World History #209</span></button></div>
+<p><a href="https://www.youtube.com/watch?v=Cd2ch4XV84s" target="_blank" rel="noopener">Open on YouTube</a> · <a href="https://www.oerproject.com/OER-Materials/OER-Media/Videos/WHP-AP/Unit7/How-World-War-I-Started" target="_blank" rel="noopener">OER Project video and transcript</a></p>
+<div id="videoNote"></div></section>
 <section><h2>Cracking the cartoon · Who did it?</h2>
 <p>John T. McCutcheon drew this cartoon as war spread in August 1914. Look closely, then use the timeline above to test what the cartoon suggests.</p>
 <figure class="source-visual"><img src="assets/crime-of-the-ages.svg" width="2048" height="1416" alt="Political cartoon titled The Crime of the Ages—Who Did It? Figures labeled with country names point at one another around a covered body labeled The Peace of Europe. A large hand enters from the upper left."><figcaption>John T. McCutcheon, <cite>The Crime of the Ages—Who Did It?</cite>, <cite>Chicago Daily Tribune</cite>, August 5, 1914. <a href="assets/crime-of-the-ages.svg" target="_blank" rel="noopener">Enlarge cartoon</a> · <a href="https://impactwhap.weebly.com/uploads/1/2/1/8/12181994/dbq_causes_ww1.pdf#page=3">Publication details</a>.</figcaption></figure>
@@ -37,6 +47,7 @@ figure{margin:1rem 0}figure img{display:block;width:100%;height:auto;border-radi
 </ol><details><summary>Help reading the labels and symbols</summary><p>“Servia” is an older spelling of Serbia. “Austria” means Austria-Hungary. A symbol is something drawn to represent an idea. Start with the label attached to the body. Then follow the pointing fingers before you look at the timeline.</p></details></div>
 <h3>What is the cartoonist saying about blame?</h3><div id="cartoonBlame"></div>
 <h3>Explain how the crisis widened</h3><div id="synthesis"></div></section>
+<section><h2>Could a different decision have slowed the spread?</h2><div id="alternate"></div></section>
 <section><h2>Across the Atlantic</h2><p>The United States chose neutrality in 1914. In the Imperialism unit, you saw how overseas trade and naval power mattered to the United States. On Day 2 you’ll examine trade data and other evidence to see what put pressure on neutrality.</p><div id="bridge"></div><div class="tools"></div></section>
 <p><small>Historical reference: <a href="https://www.open.edu/openlearn/history-the-arts/history/world-history/the-july-crisis-chronology">Annika Mombauer, The July Crisis: A chronology, OpenLearn</a>. The map and evidence cards are credited where they appear.</small></p></div></main>
 <script>
@@ -101,19 +112,30 @@ const terms=new RegExp('\\b('+Object.keys(glossary).sort((a,b)=>b.length-a.lengt
 function gloss(s){return s.split(terms).map((v,i)=>i%2?'<span class="term" tabindex="0" role="button" aria-expanded="false">'+esc(v)+'<span>'+esc(glossary[v.toLowerCase()])+'</span></span>':esc(v)).join('')}
 const writing={
  opening:['Which of your earlier decisions made a later choice harder? Identify both rounds and explain how one decision affected your options.','In Round ___ I chose ___. That made Round ___ harder because ___.','My choice in Round ___ sent the message that ___. By Round ___, that made it harder to ___ because ___.'],
+ causal:['Russia ordered general mobilization. How did that decision make waiting feel riskier to German leaders? Explain how it changed their choices.','When Russia ___, German leaders worried that ___. Waiting seemed riskier because ___.','Russia’s decision changed Germany’s choices by ___. German leaders could still ___, but they feared ___.'],
+ videoNote:['Name one decision from the video. Who made it, what did they do, and how did it change another country’s choices? Then write one sentence about what the video added or made clearer compared with the timeline.','___ decided to ___. That made it harder for ___ to ___. The video made ___ clearer by showing ___.','The video explains how ___’s choice to ___ affected ___ by ___. Compared with the timeline, it adds ___.'],
+ alternate:['Choose one decision from the timeline that might have slowed the spread of war if leaders had acted differently. What could they have done, what might have changed immediately, and which MAIN pressure would still be there?','If ___ had decided to ___, then ___ might have happened next. The pressure of ___ would still remain because ___.','A different choice at ___ might have slowed the crisis by ___. Even then, leaders would still face ___ because ___.'],
  cartoonBlame:['The title asks “Who did it?” Look at the two pairs pointing at each other: Austria and Serbia, and Russia and Germany. What do those gestures suggest about how countries explained the outbreak of war? Describe one specific gesture and use the timeline to explain why that country might point at the other.','___ points at ___. The timeline shows that ___. This suggests the cartoonist is saying ___.','By drawing ___ pointing at ___, McCutcheon suggests ___. The timeline helps explain the accusation because ___.'],
  synthesis:['The cartoon shows countries pointing fingers. Use two connected decisions from the timeline to explain how the first changed the second country’s choices. Connect one of those decisions to a MAIN pressure.','The cartoon shows countries blaming each other. When ___ decided to ___, it pushed ___ to consider ___. The MAIN pressure of ___ mattered because ___.','The pointing suggests ___. The timeline helps explain why the crisis spread: ___ made ___ more likely by ___. The MAIN pressure of ___ helps explain that link because ___.'],
  bridge:['What is one way overseas trade or interests might make it harder for the United States to remain neutral?','It might be harder to stay neutral if ___ because ___.','Even if U.S. leaders wanted to stay out, an overseas interest such as ___ could push them toward ___ by ___.']
 };
 const simulation=[["North Korea backs Iran","North Korea announces it will send military supplies to Iran. South Korea asks you to promise publicly that the U.S. will help if North Korea attacks. A clear promise might discourage an attack. It might also make South Korean leaders feel safer taking risks.","Make the public promise","You reassure South Korea and warn North Korea. You also make it harder for the U.S. to stay out if the crisis grows.","Reassure South Korea privately and call for talks","You leave more room for diplomacy. South Korea may doubt it can count on you, and North Korea may see your public silence as hesitation."],["Your ally starts a war you didn’t ask for","North Korea’s first shipment reaches Iran. South Korea declares war on North Korea, saying it wants to stop more shipments and support the United States. South Korea acted without consulting you. Its president now asks you to join the fighting.","Join South Korea","You stand with an ally whose people now face retaliation. You also enter a second war because of a decision someone else made.","Decline to join and press for a ceasefire","You keep the United States out of the fighting for now. If North Korea retaliates, South Korea faces the immediate consequences with less help from you."],["A strike kills U.S. service members","A North Korean strike in South Korea kills several U.S. service members who were already stationed there. North Korea says it was aiming at South Korean forces and offers a temporary pause if you hold off on retaliation. Your advisers know who launched the strike. They are still investigating whether the Americans were deliberately targeted.","Respond militarily now","You show that killing U.S. personnel brings consequences. You could lose the chance for a pause and widen the war before you know what happened.","Accept the pause and demand an investigation","You gain time to establish what happened and may prevent more deaths. North Korea could use the pause to regroup, and families of those killed may feel you let the attack go unanswered."],["China offers a way out, at a price","China says it will press North Korea to accept a ceasefire if the U.S. stops sending additional military aid to South Korea during talks. South Korea asks you to reject the deal. Its leaders fear being left exposed if negotiations fail.","Accept the temporary freeze","You take a chance on stopping the fighting. If talks collapse, South Korea may be in a weaker position because of a deal it opposed.","Reject the freeze and keep aid coming","You protect South Korea’s ability to defend itself. China may walk away from talks, and civilians could face more fighting while leaders wait for a better deal."],["Would you ask Congress to declare war on China?","The fighting continues. A Chinese attack hits a U.S. ship carrying supplies to South Korea and kills American sailors. China acknowledges the attack and says it will target further shipments. Congress asks you for a recommendation tonight.","Ask Congress to declare war on China","You signal that further attacks on Americans will be met with force. War between two major powers could spread much farther, and civilians and service members would bear the cost.","Recommend against a declaration and seek an emergency agreement","You leave a way to contain the conflict. China may keep attacking while talks go on, and South Korea may question how far U.S. support goes."]];
+const mainExamples=[
+ ['Britain and Germany race to build more powerful battleships.','Militarism','The two powers are building up their armed strength.'],
+ ['Germany promises to back Austria-Hungary if the crisis widens.','Alliances','Germany is choosing to support its partner.'],
+ ['Germany challenges France’s growing influence in Morocco.','Imperialism','European powers are competing for influence in another part of the world.'],
+ ['Some South Slavs want to unite across existing borders.','Nationalism','These groups want political unity based on a shared national identity.']
+];
+const mainPressures=['Militarism','Alliances','Imperialism','Nationalism'];
 const labels={};
 for(const [i,[title]] of simulation.entries()){
  labels['simChoice'+i]='Presidential simulation · Round '+(i+1)+' · '+title+' · Decision';
  labels['simReason'+i]='Presidential simulation · Round '+(i+1)+' · Why did you choose it, and who might pay the price?';
 }
 labels.opening=writing.opening[0];
+mainExamples.forEach(([example],i)=>labels['mainCheck'+i]='MAIN check · '+example);
 for(let i=0;i<cards.length;i++) labels['decision'+i]=cards[i][1]+' · '+cards[i][0]+' prediction';
-Object.assign(labels,{cartoonBlame:writing.cartoonBlame[0],synthesis:writing.synthesis[0],bridge:writing.bridge[0]});
+Object.assign(labels,{causal:writing.causal[0],videoNote:writing.videoNote[0],cartoonBlame:writing.cartoonBlame[0],synthesis:writing.synthesis[0],alternate:writing.alternate[0],bridge:writing.bridge[0]});
 const fieldIds=Object.keys(labels);
 for(const [id,[prompt,a,b]] of Object.entries(writing)) $(id).innerHTML='<label for="answer-'+id+'">'+gloss(prompt)+'</label><textarea id="answer-'+id+'" data-field="'+id+'" rows="3" maxlength="6000"></textarea><div class="frames">'+esc(a)+'<br>'+esc(b)+'</div>';
 for(const el of document.querySelectorAll('[data-cause]')) el.onclick=()=> $('cause-'+el.dataset.cause).showModal();
@@ -164,6 +186,30 @@ function drawTimeline(){
 function rememberReveal(){
  try{localStorage.setItem(key()+'_reveals',JSON.stringify([...revealed]))}catch{}
 }
+$('main-check').innerHTML=mainExamples.map(([example],i)=>'<div><label for="main-'+i+'">'+gloss(example)+'</label><select id="main-'+i+'" data-field="mainCheck'+i+'" aria-describedby="main-feedback-'+i+'"><option value="">Choose a MAIN pressure</option>'+mainPressures.map(pressure=>'<option>'+esc(pressure)+'</option>').join('')+'</select><p class="practice-feedback" id="main-feedback-'+i+'"></p></div>').join('');
+$('check-main').onclick=()=>{
+ let correct=0;
+ mainExamples.forEach(([,answer,why],i)=>{
+  const choice=$('main-'+i).value;
+  if(choice===answer)correct++;
+  $('main-feedback-'+i).textContent=!choice?'Choose a pressure first.':(choice===answer?'Correct: ':'Review: ')+answer+' — '+why;
+ });
+ $('main-status').textContent=correct+' of '+mainExamples.length+' correct. You can revise your choices.';
+};
+$('play-crash-course').onclick=()=>{
+ const player=document.createElement('iframe');
+ player.className='video-frame';
+ player.title='Crash Course World History #209: How World War I Started';
+ player.src='https://www.youtube-nocookie.com/embed/Cd2ch4XV84s?autoplay=1';
+ player.allow='autoplay; encrypted-media; picture-in-picture';
+ player.allowFullscreen=true;
+ $('video-player').replaceChildren(player);
+ player.focus();
+};
+function causalPauses(){
+ $('causal-model').hidden=step!==0||!revealed.has(0);
+ $('causal-practice').hidden=step!==2||!revealed.has(2);
+}
 function draw(){
  const [country,date,brief,options,actual,outcome]=cards[step];
  const value=state.fields['decision'+step]||'';
@@ -177,9 +223,10 @@ function draw(){
  $('card').innerHTML='<h3>'+esc(date)+' · You advise '+esc(country)+'</h3><p>'+gloss(brief)+'</p><label for="prediction">Your prediction</label><select id="prediction" data-field="decision'+step+'"><option value="">Choose a response</option>'+options.map(o=>'<option>'+esc(o)+'</option>').join('')+'</select><div><button id="reveal">Reveal what happened</button></div><p id="outcome" role="status"></p>';
  $('prediction').value=value;
  $('reveal').disabled=!value;
- function show(){ $('outcome').innerHTML='<strong>'+gloss(options[actual])+'.</strong> '+gloss(outcome); }
+ function show(){ $('outcome').innerHTML='<strong>'+gloss(options[actual])+'.</strong> '+gloss(outcome); causalPauses(); }
  if(revealed.has(step)&&value) show();
  $('reveal').onclick=()=>{revealed.add(step);rememberReveal();show();drawTimeline();$('next').disabled=step===cards.length-1};
+ causalPauses();
  $('prev').disabled=step===0;$('next').disabled=step===cards.length-1||!revealed.has(step);
 }
 $('prev').onclick=()=>{step--;draw()};
@@ -279,7 +326,7 @@ async function begin(){
   if(!blocked)status(meta.verified===hash(state)?'Cloud verified':'Cloud ready');
  }catch{status('Cloud unavailable — working from this device.')}
  $('student').textContent='Student alias: '+alias;
- document.querySelectorAll('textarea[data-field]').forEach(el=>el.value=state.fields[el.dataset.field]||'');
+ document.querySelectorAll('textarea[data-field], #main-check select[data-field]').forEach(el=>el.value=state.fields[el.dataset.field]||'');
  let opened=[];
  try{opened=JSON.parse(localStorage.getItem(key()+'_reveals')||'[]')}catch{}
  for(const i of Array.isArray(opened)?opened:[]) if(Number.isInteger(i)&&links[i]&&state.fields['decision'+i]) revealed.add(i);
@@ -297,9 +344,10 @@ document.addEventListener('input',e=>{
  const id=e.target.dataset.field;if(!id||!state)return;
  state.fields[id]=e.target.value;
  if(id.startsWith('sim'))simControls();
+ if(id.startsWith('mainCheck')){$('main-feedback-'+id.slice(9)).textContent='';$('main-status').textContent=''}
  if(id.startsWith('decision')){
   $('reveal').disabled=!e.target.value;
-  if(!e.target.value){revealed.delete(step);rememberReveal();drawTimeline();$('next').disabled=true;$('outcome').textContent=''}
+  if(!e.target.value){revealed.delete(step);rememberReveal();drawTimeline();$('next').disabled=true;$('outcome').textContent='';causalPauses()}
  }
  local();complete();schedule();
 });
