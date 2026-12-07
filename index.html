@@ -186,7 +186,19 @@ function drawTimeline(){
 function rememberReveal(){
  try{localStorage.setItem(key()+'_reveals',JSON.stringify([...revealed]))}catch{}
 }
-$('main-check').innerHTML=mainExamples.map(([example],i)=>'<div><label for="main-'+i+'">'+gloss(example)+'</label><select id="main-'+i+'" data-field="mainCheck'+i+'" aria-describedby="main-feedback-'+i+'"><option value="">Choose a MAIN pressure</option>'+mainPressures.map(pressure=>'<option>'+esc(pressure)+'</option>').join('')+'</select><p class="practice-feedback" id="main-feedback-'+i+'"></p></div>').join('');
+function shuffledMainItems(items){
+ const shuffled=items.slice();
+ for(let i=shuffled.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1));
+  [shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];
+ }
+ if(shuffled.every((item,i)=>item===items[i])) shuffled.push(shuffled.shift());
+ return shuffled;
+}
+$('main-check').innerHTML=shuffledMainItems(mainExamples.map((_,i)=>i)).map(i=>{
+ const [example]=mainExamples[i];
+ return '<div><label for="main-'+i+'">'+gloss(example)+'</label><select id="main-'+i+'" data-field="mainCheck'+i+'" aria-describedby="main-feedback-'+i+'"><option value="">Choose a MAIN pressure</option>'+shuffledMainItems(mainPressures).map(pressure=>'<option>'+esc(pressure)+'</option>').join('')+'</select><p class="practice-feedback" id="main-feedback-'+i+'"></p></div>';
+}).join('');
 $('check-main').onclick=()=>{
  let correct=0;
  mainExamples.forEach(([,answer,why],i)=>{
